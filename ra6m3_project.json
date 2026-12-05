@@ -1,0 +1,6 @@
+{
+  "bus": "UART",
+  "role": "Boot",
+  "fsp": "6.7.0",
+  "target": "R7FA6M3AH3CFC"
+}
